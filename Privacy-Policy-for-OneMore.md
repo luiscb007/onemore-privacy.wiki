@@ -1,5 +1,3 @@
-Privacy Policy for OneMore
-
 Last updated: March 7, 2026
 
 OneMore ("we", "our", or "us") operates the OneMore mobile application. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.
